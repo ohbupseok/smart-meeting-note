@@ -1,0 +1,28 @@
+{
+  "name": "joylab-성과-면담-보고서-자동-생성기",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "@google/genai": "^1.29.0",
+    "jspdf": "2.5.1",
+    "docx": "8.5.0",
+    "file-saver": "2.0.5",
+    "@babel/runtime": "7.24.7",
+    "fflate": "0.8.2",
+    "diff": "5.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

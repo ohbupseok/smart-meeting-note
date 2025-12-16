@@ -1,0 +1,5 @@
+{
+  "name": "JoyLab 성과 면담 보고서 자동 생성기",
+  "description": "면담 목적, 상황, 계획을 입력하면 HR 전문가 수준의 구조화된 성과 면담 보고서를 자동으로 생성해주는 어플리케이션입니다.",
+  "requestFramePermissions": []
+}
